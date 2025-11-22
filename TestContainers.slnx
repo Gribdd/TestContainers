@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TestContainers/TestDriver.csproj" />
+  <Project Path="TestProject/TestProject.csproj" />
+</Solution>
